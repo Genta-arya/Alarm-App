@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "599007680612",
+    "project_id": "alarm-cf82e",
+    "storage_bucket": "alarm-cf82e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:599007680612:android:13a0a49e99aa7e36846771",
+        "android_client_info": {
+          "package_name": "com.alarm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "YOUR_FIREBASE_ANDROID_API_KEY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
