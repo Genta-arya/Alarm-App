@@ -1,0 +1,10 @@
+Genta Alarm v1.5.3+11
+https://alarm-cf82e.web.app
+arm64-v8a : Shorebird 1.5.3+2011
+armeabi-v7a : Shorebird 1.5.3+1011
+x86_64 : Shorebird 1.5.3+4011
+
+Release Title: Perbaikan Muat Ulang Otomatis OTA, Optimasi Hemat Baterai & Redesign Onboarding
+- Perbaikan fitur Muat Ulang setelah update patch Shorebird OTA dengan RestartTrampolineActivity (:restart process) agar aplikasi langsung terbuka kembali tanpa tertutup/crash.
+- Optimasi hemat baterai drastis: pause semua timer saat layar mati/background, isolasi rebuild jam 1 detik dengan ValueNotifier, dan pengurangan wakeup/tulis Firestore.
+- Redesign Onboarding interaktif dengan animasi parallax dan pratinjau langsung.
